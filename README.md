@@ -268,3 +268,10 @@ docker run --rm -p 5000:5000 traffic-flow-app
 - ESP32-CAM does not reliably encode full MP4 on-device; this design uploads frame sequences.
 - You can convert stored frames into a video later for reporting/demo purposes.
 
+
+---
+
+## Portfolio & Technical Write-Up
+
+- **Project Overview:** [Real-Time Traffic Flow Prediction](https://shahbazfdev.github.io/projects/traffic-flow-prediction/)
+- **Architecture Deep Dive:** [Real-Time Traffic Flow Prediction with ESP32-CAM, YOLOv11, and LSTM](https://shahbazfdev.github.io/blog/real-time-traffic-flow-prediction-esp32-yolov11-lstm/)
